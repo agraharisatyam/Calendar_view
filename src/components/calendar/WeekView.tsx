@@ -102,7 +102,7 @@ export function WeekView({ weekStartsOn = 0, date = new Date(), events = [], int
             <div
               key={d.toISOString()}
               className="relative h-[88rem] bg-white dark:bg-gray-950"
-              ref={(el) => (colRef.current[idx] = el)}
+              ref={(el) => { colRef.current[idx] = el; }}
               onMouseDown={(e) => handleMouseDown(idx, e)}
               onMouseMove={(e) => handleMouseMove(idx, e)}
               onMouseUp={() => handleMouseUp(idx)}
